@@ -9,7 +9,7 @@ using namespace geode::prelude;
 
 #include <capeling.soggy-mod/include/Events.hpp>
 //#include <timestepyt.heisbehindthetree/api/API.hpp>
-//#include <timestepyt.deltarune_textboxes/api/API.hpp>
+//#include <timestepyt.deltarune_textboxes/API.hpp>
 
 Dispatch<CCNode*, CCRect> createNekoRectEvent{"create-neko-rect"_spr};
 Dispatch<CCNode*> createNekoEvent{"create-neko"_spr};
